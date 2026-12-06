@@ -76,6 +76,74 @@ export const App = () => {
               </div>
             </div>
           </section>
+
+          {/* Main Dashboard Content */}
+          <section className="grid grid-cols-1 gap-6 lg:grid-cols-3">
+            <div className="rounded-2xl border border-slate-200 p-6 shadow-sm bg-white lg:col-span-1">
+              <div>
+                <h2 className="font-bold text-xl text-black mb-2">Add Transaction</h2>
+                <p className="text-gray-700 text-base">Record Your Income & Expenses</p>
+              </div>
+              <form className="mt-6 space-y-5">
+                <div>
+                  <label className="mb-2 text-black text-base font-bold">
+                    Transaction Type
+                  </label>
+                  <div className="grid grid-cols-2 gap-4 mt-3">
+                    <button className="bg-emerald-100 border border-emerald-600 text-emerald-700 p-3 rounded-xl cursor-pointer">
+                      + Income
+                    </button>
+                    <button className="bg-white border border-gray-500 p-3 rounded-xl cursor-pointer">
+                      - Expense
+                    </button>
+                  </div>
+                </div>
+                <div>
+                  <label className="mb-2 text-black text-base font-bold">
+                    Transaction Title
+                  </label>
+                  <div className="mt-2 border border-gray-500 p-3 rounded-xl cursor-pointer">
+                    <input type="text" placeholder="e.g Grocery Shopping" className="outline-none w-full cursor-pointer" />
+                  </div>
+                </div>
+                <div>
+                  <label className="mb-2 text-black text-base font-bold">
+                    Amount (₹)
+                  </label>
+                  <div className="mt-2 border border-gray-500 p-3 rounded-xl cursor-pointer">
+                    <input type="number" placeholder="Enter amount" className="outline-none w-full cursor-pointer" />
+                  </div>
+                </div>
+                <div>
+                  <label className="mb-2 text-black text-base font-bold">
+                    Category
+                  </label>
+                  <select className="w-full rounded-xl border border-gray-500 p-3 mt-2 text-sm outline-none cursor-pointer">
+                    <option>Select Category</option>
+                    <option>Salary</option>
+                    <option>Food</option>
+                    <option>Shopping</option>
+                    <option>Travel</option>
+                    <option>Bills</option>
+                    <option>Entertainment</option>
+                    <option>Freelance</option>
+                    <option>Other</option>
+                  </select>
+                </div>
+                <div>
+                  <label className="mb-2 text-black text-base font-bold">
+                  Date
+                  </label>
+                  <div className="mt-2 border border-gray-500 p-3 rounded-xl cursor-pointer">
+                  <input type="date" className="outline-none w-full cursor-pointer"/>
+                  </div>
+                </div>
+                <div className="text-center bg-indigo-600 p-3 rounded-xl cursor-pointer">
+                  <button className="text-white cursor-pointer">Save Transaction</button>
+                </div>
+              </form>
+            </div>
+          </section>
         </main>
       </div>
     </>

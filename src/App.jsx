@@ -132,16 +132,44 @@ export const App = () => {
                 </div>
                 <div>
                   <label className="mb-2 text-black text-base font-bold">
-                  Date
+                    Date
                   </label>
                   <div className="mt-2 border border-gray-500 p-3 rounded-xl cursor-pointer">
-                  <input type="date" className="outline-none w-full cursor-pointer"/>
+                    <input type="date" className="outline-none w-full cursor-pointer" />
                   </div>
                 </div>
                 <div className="text-center bg-indigo-600 p-3 rounded-xl cursor-pointer">
                   <button className="text-white cursor-pointer">Save Transaction</button>
                 </div>
               </form>
+            </div>
+
+            <div className="bg-white shadow-sm lg:col-span-2 border-slate-200 rounded-2xl p-6">
+              <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-center">
+                <div>
+                  <h3 className="text-black text-xl font-bold">Recent Transactions</h3>
+                  <p className="text-slate-500 text-sm mt-1">Your Latest Finacial Activity</p>
+                </div>
+                <div>
+                  <button className="text-indigo-700 font-medium">View All</button>
+                </div>
+              </div>
+              <div className="flex flex-col sm:flex-row mt-6 gap-3">
+              <input type="text" className="min-w-0 border outline-none flex-1 p-2 border-slate-500 rounded-xl" placeholder="Search Transactions"/>
+              <select className="flex-none border outline-none flex-none p-2 border-slate-500 rounded-xl">
+                <option>All Categories</option>
+                <option>Food</option>
+                <option>Travel</option>
+                <option>Shopping</option>
+                <option>Cash</option>
+                <option>Investments</option>
+              </select>
+              </div>
+              <div className="flex mt-5 gap-3 flex-wrap">
+                <button className="bg-indigo-600 text-white px-4 py-2 rounded-lg text-xs font-semibold">All</button>
+                <button className="bg-slate-100 text-slate-600 px-4 py-2 rounded-lg text-xs font-semibold">Income</button>
+                <button className="bg-slate-100 text-slate-600 px-4 py-2 rounded-lg text-xs font-semibold">Expense</button>
+              </div>
             </div>
           </section>
         </main>

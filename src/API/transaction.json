@@ -1,0 +1,47 @@
+[
+    {
+        "id":1,
+        "title": "Monthly Salary",
+        "category": "Salary",
+        "date": "07 December 2026",
+        "amount": 25000,
+        "type": "income",
+        "icon": "💼"
+    },
+     {
+    "id": 2,
+    "title": "Grocery Shopping",
+    "category": "Food",
+    "date": "13 Nov 2026",
+    "amount": 2500,
+    "type": "expense",
+    "icon": "🛒"
+  },
+  {
+    "id": 3,
+    "title": "Netflix Subscription",
+    "category": "Entertainment",
+    "date": "12 Nov 2026",
+    "amount": 499,
+    "type": "expense",
+    "icon": "🎬"
+  },
+  {
+    "id": 4,
+    "title": "Freelance Project",
+    "category": "Freelance",
+    "date": "11 Nov 2026",
+    "amount": 8000,
+    "type": "income",
+    "icon": "💻"
+  },
+  {
+    "id": 5,
+    "title": "Petrol",
+    "category": "Travel",
+    "date": "10 Nov 2026",
+    "amount": 1200,
+    "type": "expense",
+    "icon": "⛽"
+  }
+]
